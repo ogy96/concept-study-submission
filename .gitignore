@@ -1,0 +1,22 @@
+# Jupyter
+**/.ipynb_checkpoints/
+**/__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Environments
+.venv/
+venv/
+env/
+.conda/
+conda/
+
+# Outputs (optional)
+outputs/
+results/
+tmp/
+*.log

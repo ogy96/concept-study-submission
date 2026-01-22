@@ -1,0 +1,4 @@
+kmeans_cluster,steps_mean,steps_gini,gender_step_gap,urban_percent,hale_60
+0,5522.51,0.26,-508.15,82.43,19.15
+1,4212.72,0.29,-991.99,71.24,15.94
+2,4797.86,0.28,-624.71,69.33,17.95

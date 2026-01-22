@@ -1,0 +1,35 @@
+﻿c.name,c.louvain_community,c.kmeans_cluster
+Saudi Arabia,1,2
+Australia,3,2
+Canada,3,2
+China,4,0
+Italy,10,0
+Chile,12,0
+Finland,12,0
+France,12,0
+Germany,12,0
+Norway,12,0
+Spain,12,0
+Sweden,12,0
+Thailand,13,1
+Brazil,16,1
+Denmark,17,0
+Japan,17,0
+Singapore,17,0
+Malaysia,18,2
+Belgium,19,0
+New Zealand,20,2
+Ireland,22,0
+South Africa,23,1
+Ukraine,24,0
+Indonesia,25,1
+Poland,26,0
+India,28,1
+Philippines,28,1
+Romania,28,1
+Portugal,29,0
+Greece,30,0
+Hungary,31,0
+Mexico,33,2
+Qatar,33,2
+United Arab Emirates,33,2
